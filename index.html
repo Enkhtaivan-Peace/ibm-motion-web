@@ -8,7 +8,7 @@
   <title>HTML filelist | SK Innovation ESG Data Platform</title>
   <!-- css link -->
   <link rel="stylesheet" href="./css/common.css">
-  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" /> -->
 </head>
 
 <body>
@@ -300,7 +300,7 @@
           <div class="wrapper">
             <div class="video-player  mt66 mb55 ">
               <img src="images/mob/section3/video-player-img.png" />
-              <button class="play-btn">
+              <button class="play-btn" data-popup-open="#author-popup">
                 <img src="images/mob/section3/play-btn.png" />
               </button>
             </div>
@@ -491,7 +491,7 @@
                           </div>
                           <div class="book_container__video__scene">
                             <img src="./images/pc/section3/student.jpg" class="book_container__video__scene__ss" alt="video scene screenshot">
-                            <img src="./images/pc/section3/play_btn_red.png" class="book_container__video__scene__btn" alt="video play button">
+                            <img src="./images/pc/section3/play_btn_red.png" class="book_container__video__scene__btn" data-popup-open="#children-popup" alt="video play button">
                           </div>
                         </div>
                       </div>
@@ -582,24 +582,31 @@
                       <h2>all-in-one <span>교사용 지도서</span></h2>
                     </div>
                     <div class="subtab__main">
-                      <div class="subtab__main__inner">
-                        <div class="subtab__per">
-                          <button class="bigtext w-448 m-center">도입부터 보충·심화 학습, 마무리까지!</button>
-                          <div class="subtab__per__img">
-                            <img src="images/pc/section3/subtab1-1.png" alt="" />
-                            <button class="circle-btn">자세히<br> 보기</button>
-                          </div>
-                        </div>
-                        <div class="subtab__per">
-                          <button class="bigtext w-500">우리 반 수학 수업을 특별하게 만들고 싶다면?</button>
+                      <div class="subtab__main__inner swiper">
+                        <div class="swiper-wrapper">
+                          <div class="subtab__per swiper-slide">
+                            <button class="bigtext w-448 m-center">도입부터 보충·심화 학습, 마무리까지!</button>
                             <div class="subtab__per__img">
-                              <img src="images/pc/section3/subtab1-2.png" alt="" />
+                              <img src="images/pc/section3/subtab1-1.png" alt="" />
+                              <button class="circle-btn">자세히<br> 보기</button>
+                            </div>
+
+                            <button class="subtab__per__title__button">자세히 보기</button>
+                          </div>
+                          <div class="subtab__per swiper-slide">
+                            <button class="bigtext w-500">우리 반 수학 수업을 특별하게 만들고 싶다면?</button>
+                            <div class="subtab__per__img">
+                                <img src="images/pc/section3/subtab1-2.png" alt="" />
                               <button class="circle-btn circle-btn--second">자세히<br> 보기</button>
                             </div>
+
+                            <button class="subtab__per__title__button">자세히 보기</button>
                           </div>
                         </div>
+                        <div class="swiper-pagination"></div>
                       </div>
                     </div>
+                  </div>
                     <!--end of subtab1-->
                     <!--subtab2-->
                     <div id="subtab_2" class="subtab__panel__content">
@@ -1142,6 +1149,22 @@
       </div>
     </div>
   </section>
+  </div>
+  <div class="layerPop layerPop--author" id="author-popup">
+    <button type="button" class="btnClose" data-popup-close="#author-popup"><img src="images/pc/section3/popup-close.png" alt="popup-close"></button>
+    <div class="layerWrap">
+      <video controls>
+        <source src="https://wcontents.ybmcloud.com/mp4/math_interview.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+  <div class="layerPop layerPop--children" id="children-popup">
+    <button type="button" class="btnClose" data-popup-close="#children-popup"><img src="images/pc/section3/popup-close.png" alt="popup-close"></button>
+    <div class="layerWrap">
+      <video controls>
+        <source src="https://wcontents.ybmcloud.com/mp4/math3-1/3-1-2_play_2.mp4" type="video/mp4">
+      </video>
+    </div>
   </div>
   <div class="dimmed"></div>
   <script src="./js/commonJs.min.js"></script>

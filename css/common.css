@@ -3540,17 +3540,45 @@ body {
 .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member {
   position: relative;
   text-align: right;
-  padding-top: 16px;
+}
+
+@media screen and (max-width: 1920px) {
+  .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member {
+    padding-top: 0.83333vw;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member {
+    padding-top: 16px;
+  }
+}
+
+@media only screen and (max-width: 720px) {
+  .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member {
+    padding-top: 3.19444vw;
+  }
 }
 
 .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member img {
   width: auto;
-  height: 157px;
+}
+
+@media screen and (max-width: 1920px) {
+  .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member img {
+    height: 8.17708vw;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member img {
+    height: 157px;
+  }
 }
 
 @media only screen and (max-width: 720px) {
   .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member img {
-    height: 130px;
+    height: 36.11111vw;
   }
 }
 
@@ -3580,6 +3608,12 @@ body {
 @media screen and (min-width: 1920px) {
   .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member .about {
     font-size: 16px;
+  }
+}
+
+@media only screen and (max-width: 720px) {
+  .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member .about {
+    left: 5vw;
   }
 }
 
@@ -3613,43 +3647,43 @@ body {
 
 @media screen and (max-width: 1920px) {
   .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member .about__description {
-    font-size: 0.9375vw;
+    font-size: 0.78125vw;
   }
 }
 
 @media screen and (min-width: 1920px) {
   .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member .about__description {
-    font-size: 18px;
+    font-size: 15px;
   }
 }
 
 @media screen and (max-width: 1920px) {
   .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member .about__description {
-    line-height: 1.25vw;
+    line-height: 1.04167vw;
   }
 }
 
 @media screen and (min-width: 1920px) {
   .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member .about__description {
-    line-height: 24px;
+    line-height: 20px;
   }
 }
 
 @media screen and (max-width: 1920px) {
   .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member .about__description {
-    margin-top: 1.45833vw;
+    margin-top: 0.26042vw;
   }
 }
 
 @media screen and (min-width: 1920px) {
   .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member .about__description {
-    margin-top: 28px;
+    margin-top: 5px;
   }
 }
 
 @media only screen and (max-width: 720px) {
   .section3 .js-tab [role='tabpanel'] .memberSwiper .swiper-wrapper .swiper-slide .member .about__description {
-    font-size: 2.91667vw;
+    font-size: 3.05556vw;
     line-height: 4.72222vw;
     margin-top: 1.38889vw;
   }
@@ -5501,6 +5535,7 @@ body {
 .section3 .js-tab [role='tabpanel'] .panel2 .slide-container .slide__second__image__book2 .book_container__video__scene__btn {
   position: absolute;
   right: -35px;
+  cursor: pointer;
   bottom: 0;
 }
 
@@ -7322,7 +7357,47 @@ body {
   -webkit-box-pack: space-evenly;
   -ms-flex-pack: space-evenly;
   justify-content: space-evenly;
-  padding: 50px 0 100px 0;
+}
+
+@media screen and (max-width: 1920px) {
+  .section3 .panelcontent .subtab__main__inner {
+    padding-top: 2.60417vw;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .section3 .panelcontent .subtab__main__inner {
+    padding-top: 50px;
+  }
+}
+
+@media only screen and (max-width: 720px) {
+  .section3 .panelcontent .subtab__main__inner {
+    padding-top: 6.94444vw;
+  }
+}
+
+.section3 .panelcontent .subtab__main__inner .swiper-pagination {
+  display: none;
+}
+
+@media only screen and (max-width: 720px) {
+  .section3 .panelcontent .subtab__main__inner .swiper-pagination {
+    display: block;
+    position: absolute;
+    bottom: 28.75vw;
+  }
+  .section3 .panelcontent .subtab__main__inner .swiper-pagination-bullet {
+    margin-left: 1.80556vw;
+    width: 2.77778vw;
+    height: 2.77778vw;
+    border-radius: 50%;
+    background-color: #d4e3ef;
+    cursor: pointer;
+  }
+  .section3 .panelcontent .subtab__main__inner .swiper-pagination-bullet-active {
+    background-color: #015ba9;
+  }
 }
 
 .section3 .panelcontent .subtab__element {
@@ -7742,9 +7817,27 @@ body {
   -webkit-box-direction: normal;
   -ms-flex-direction: column;
   flex-direction: column;
-  -webkit-box-pack: center;
-  -ms-flex-pack: center;
-  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+@media screen and (max-width: 1920px) {
+  .section3 .panelcontent .subtab__per {
+    height: 26.40625vw;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .section3 .panelcontent .subtab__per {
+    height: 507px;
+  }
+}
+
+@media only screen and (max-width: 720px) {
+  .section3 .panelcontent .subtab__per {
+    height: 110.27778vw;
+  }
 }
 
 .section3 .panelcontent .subtab__per button {
@@ -7852,13 +7945,13 @@ body {
 
 @media screen and (max-width: 1920px) {
   .section3 .panelcontent .subtab__per__img {
-    padding-top: 3.54167vw;
+    padding-top: 1.5625vw;
   }
 }
 
 @media screen and (min-width: 1920px) {
   .section3 .panelcontent .subtab__per__img {
-    padding-top: 68px;
+    padding-top: 30px;
   }
 }
 
@@ -7977,11 +8070,7 @@ body {
 
 @media only screen and (max-width: 720px) {
   .section3 .panelcontent .subtab__per__img .circle-btn {
-    bottom: -6.94444vw;
-    left: -2.77778vw;
-    font-size: 2.5vw;
-    letter-spacing: -0.13889vw;
-    line-height: 3.61111vw;
+    display: none;
   }
 }
 
@@ -8392,6 +8481,25 @@ body {
   }
 }
 
+.section3 .panelcontent .subtab__per__title__button {
+  display: none;
+}
+
+@media only screen and (max-width: 720px) {
+  .section3 .panelcontent .subtab__per__title__button {
+    display: block;
+    background-color: #ef5a62;
+    color: #fff;
+    font-family: "NanumSquareBold";
+    position: absolute;
+    width: 45.41667vw;
+    font-size: 3.75vw;
+    height: 10.69444vw;
+    border-radius: 2.77778vw;
+    bottom: 9.72222vw;
+  }
+}
+
 .section3__box {
   min-width: 40%;
   border-radius: 10px;
@@ -8569,6 +8677,105 @@ body {
   100% {
     -webkit-transform: translateY(0%);
     transform: translateY(0%);
+  }
+}
+
+.layerPop {
+  z-index: 1000;
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: none;
+}
+
+.layerPop .layerWrap {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  -webkit-transform: translate3d(-50%, -50%, 0);
+  transform: translate3d(-50%, -50%, 0);
+  height: auto;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 1920px) {
+  .layerPop .layerWrap {
+    width: 62.5vw;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .layerPop .layerWrap {
+    width: 1200px;
+  }
+}
+
+.layerPop .layerWrap video {
+  width: 100%;
+  height: auto;
+}
+
+.layerPop .btnClose {
+  position: fixed;
+  z-index: 99;
+}
+
+@media screen and (max-width: 1920px) {
+  .layerPop .btnClose {
+    height: 2.60417vw;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .layerPop .btnClose {
+    height: 50px;
+  }
+}
+
+@media screen and (max-width: 1920px) {
+  .layerPop .btnClose {
+    width: 2.60417vw;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .layerPop .btnClose {
+    width: 50px;
+  }
+}
+
+@media screen and (max-width: 1920px) {
+  .layerPop .btnClose {
+    top: 1.04167vw;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .layerPop .btnClose {
+    top: 20px;
+  }
+}
+
+@media screen and (max-width: 1920px) {
+  .layerPop .btnClose {
+    right: 1.04167vw;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .layerPop .btnClose {
+    right: 20px;
+  }
+}
+
+@media only screen and (max-width: 720px) {
+  .layerPop .btnClose {
+    height: 6.94444vw;
+    width: 6.94444vw;
+    top: 2.77778vw;
+    right: 2.77778vw;
   }
 }
 
